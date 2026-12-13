@@ -5,5 +5,3 @@
 3. Actions → “Listeyi guncelle” → Run workflow.
 4. Oynatıcıya ekleyeceğin sabit adres:
    `https://raw.githubusercontent.com/KULLANICI_ADIN/tv-listem/main/playlist.m3u`
-
-Sorunlu kanallar `rapor.txt` dosyasında görünür. Kanal eklemek veya adres değiştirmek için `channels.csv` dosyasını düzenle.
