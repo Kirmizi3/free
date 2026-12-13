@@ -1,0 +1,55 @@
+ulke,kategori,ad,id,logo,adresler
+Türkiye,Genel,TRT 1,TRT1.tr,https://i.imgur.com/j786OLG.png,https://tv-trt1.medya.trt.com.tr/master.m3u8
+Türkiye,Genel,ATV,ATV.hu,https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Atv_logo_2018.png/250px-Atv_logo_2018.png,http://141.94.193.53:80/ATV_HD/index.m3u8 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
+Türkiye,Genel,Show TV,ShowTV.tr,https://i.imgur.com/1l7SCCu.png,https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
+Türkiye,Genel,Star TV,StarTV.mn,https://i.imgur.com/R6hxJgl.png,https://cdn4.skygo.mn/live/disk1/Star/HLSv3-FTA/Star.m3u8 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
+Türkiye,Genel,Kanal D,KanalD.tr,https://i.imgur.com/9o1atM6.png,https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+Türkiye,Genel,NOW,NOW.tr,https://i.imgur.com/5EYjWK7.png,https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+Türkiye,Genel,TV 8,TV8.tr,https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png,https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3 https://tv8-live.daioncdn.net/tv8/tv8.m3u8
+Türkiye,Genel,Kanal 7,Kanal7.tr,https://i.imgur.com/0gq9xOm.png,https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
+Türkiye,Genel,Beyaz TV,BeyazTV.tr,https://i.imgur.com/uykIdML.png,https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
+Türkiye,Genel,360,360.tr,https://i.imgur.com/agn47sQ.png,https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
+Türkiye,Genel,TRT Türk,TRTTurk.tr,https://i.imgur.com/OSTOQNw.png,https://tv-trtturk.medya.trt.com.tr/master.m3u8
+Türkiye,Haber,TRT Haber,TRTHaber.tr,https://i.imgur.com/OVfo8Ab.png,https://tv-trthaber.medya.trt.com.tr/master.m3u8
+Türkiye,Haber,A Haber,AHaber.tr,https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png,https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+Türkiye,Haber,NTV,NTV.cl,https://i.imgur.com/b8W3Aah.png,http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/223012 https://cdn1tlinkgo.tlink.cl/ntvhd/mono.m3u8 https://cdn4.skygo.mn/live/disk1/NTVHD/HLSv3-FTA/NTVHD.m3u8
+Türkiye,Haber,Halk TV,HalkTV.tr,https://i.imgur.com/xM0HA30.png,https://halktv-live.daioncdn.net/halktv/halktv.m3u8
+Türkiye,Haber,TGRT Haber,TGRTHaber.tr,https://i.imgur.com/PrxwKDw.png,https://canli.tgrthaber.com/tgrt.m3u8
+Türkiye,Haber,Bloomberg HT,BloombergHT.tr,https://i.imgur.com/bmkXfIE.png,https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8
+Türkiye,Haber,TVNET,TVNET.tr,https://i.imgur.com/mQo8yWQ.png,https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8
+Türkiye,Haber,24 TV,24TV.tr,https://i.imgur.com/8FO41es.png,https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
+Türkiye,Haber,TBMM TV,TBMMTV.tr,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/TBMM_TV_logo.svg/960px-TBMM_TV_logo.svg.png,https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
+Türkiye,Spor,TRT Spor,TRTSpor.tr,https://i.imgur.com/N2wGZyf.png,https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+Türkiye,Spor,TRT Spor 2,,https://i.imgur.com/ysKteM8.png,https://tv-trtspor2.medya.trt.com.tr/master.m3u8
+Türkiye,Spor,A Spor,ASpor.tr,https://i.imgur.com/ZhkZzLf.png,https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+Türkiye,Çocuk,TRT Çocuk,TRTCocuk.tr,https://i.imgur.com/QLFmD6d.png,https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+Türkiye,Çocuk,Minika Çocuk,MinikaCocuk.tr,https://i.imgur.com/VCywMTv.png,https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
+Türkiye,Çocuk,Minika Go,MinikaGo.tr,https://i.imgur.com/qIoipDq.png,https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+Türkiye,Kültür ve Belgesel,TRT 2,TRT2.tr,https://i.imgur.com/lNWrOE2.png,https://tv-trt2.medya.trt.com.tr/master.m3u8
+Türkiye,Kültür ve Belgesel,TRT Belgesel,TRTBelgesel.tr,https://i.imgur.com/MGO87pe.png,https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+Türkiye,Müzik,TRT Müzik,TRTMuzik.tr,https://i.imgur.com/fIVFCEd.png,https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+Türkiye,Müzik,Dream Türk,DreamTurk.tr,https://i.imgur.com/vJ8VaZi.png,https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+Türkiye,Müzik,Kral Pop TV,KralPopTV.tr,https://i.imgur.com/ch365lh.png,https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
+Almanya,Genel,Das Erste,DasErste.de,https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Das_Erste_2014.svg/500px-Das_Erste_2014.svg.png,https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
+Almanya,Genel,ZDF,ZDF.de,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/ZDF_logo.svg/500px-ZDF_logo.svg.png,http://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
+Almanya,Genel,ZDFneo,ZDFneo.de,https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/ZDFneo2017_Logo.svg/500px-ZDFneo2017_Logo.svg.png,https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
+Almanya,Genel,ONE,One.de,https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/500px-One_2022.svg.png,https://mcdn-one.ard.de/ardone/hls/master.m3u8 https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
+Almanya,Haber,Tagesschau24,tagesschau24.de,https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Tagesschau24-2012.svg/500px-Tagesschau24-2012.svg.png,https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+Almanya,Haber,Phoenix,Phoenix.de,https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Phoenix-logo-2018.svg/500px-Phoenix-logo-2018.svg.png,https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
+Almanya,Haber,Welt,Welt.de,https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Welt_TV_Logo_2016.svg/500px-Welt_TV_Logo_2016.svg.png,https://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8
+Almanya,Çocuk,KiKA,KIKA.de,https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Kika_2012.svg/500px-Kika_2012.svg.png,https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
+Almanya,Kültür ve Belgesel,ARTE,ARTEFrench.fr,https://api-cdn.arte.tv/img/v2/image/j4EoSJjX26uySVWdmt3EmS/1920x1080,https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8 https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
+Almanya,Kültür ve Belgesel,3sat,3sat.de,https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/500px-3sat_2019.svg.png,https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8
+Almanya,Kültür ve Belgesel,ZDFinfo,ZDFinfo.de,https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/ZDFinfo_2011.svg/500px-ZDFinfo_2011.svg.png,https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8
+Almanya,Kültür ve Belgesel,ARD Alpha,ARDalpha.de,https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/500px-ARD_alpha.svg.png,https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+Almanya,Bölgesel,WDR,WDR.de,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Wdr_fernsehen_logo_2016.svg/500px-Wdr_fernsehen_logo_2016.svg.png,https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8
+Almanya,Bölgesel,NDR Niedersachsen,NDRFernsehenNiedersachsen.de,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png,https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+Almanya,Bölgesel,BR Süd,BRFernsehenSud.de,https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Logo_BR_Fernsehen_2021.svg/500px-Logo_BR_Fernsehen_2021.svg.png,https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
+Almanya,Bölgesel,MDR Sachsen,MDRFernsehenSachsen.de,https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/500px-MDR_Logo_2017.svg.png,https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8
+Almanya,Bölgesel,SWR Baden-Württemberg,SWRFernsehenBadenWurttemberg.de,https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/500px-SWR_Logo_2023.svg.png,https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
+Almanya,Bölgesel,HR,HRFernsehen.de,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/500px-HR-Fernsehen_Logo_2023.svg.png,https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8
+Almanya,Bölgesel,RBB Berlin,RBBBerlin.de,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/500px-Rbb_Fernsehen_Logo_2017.08.svg.png,https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
+Almanya,Bölgesel,SR,SRFernsehen.de,https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/500px-SR_Fernsehen_Logo_2023.svg.png,https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
+Almanya,Bölgesel,Radio Bremen,RadioBremenFernsehen.de,https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Logo_Radio_Bremen.svg/500px-Logo_Radio_Bremen.svg.png,https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
+Almanya,Müzik,DELUXE MUSIC,DeluxeMusic.de,https://i.imgur.com/E65GQN9.png,https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+Almanya,Müzik,SCHLAGER DELUXE,SchlagerDeluxe.de,https://i.imgur.com/YPpgUOg.png,https://sdn-global-live-streaming-packager-cache.3qsdn.com/26658/26658_264_live.m3u8
